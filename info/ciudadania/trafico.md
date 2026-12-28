@@ -4,7 +4,7 @@
 
     Esta información se basa en la anterior edición; todavía está pendiente de confirmar.
 
-La X Carrera Nocturna SantYaGo10K discurre por varias de las principales vías de Santiago de Compostela. Por ello,
+La XI Carrera Nocturna SantYaGo10K discurre por varias de las principales vías de Santiago de Compostela. Por ello,
 en esta página encontrarás la información relativa a los **cortes y desvíos de tráfico en las calles afectadas**.
 
 [Recorrido](https://www.santyago10k.run/es/durante/recorrido){ .md-button }
@@ -12,7 +12,7 @@ en esta página encontrarás la información relativa a los **cortes y desvíos 
 En esta página contiene tanto un [Mapa Interactivo](#mapa-interactivo) como un
 [listado de las calles](#desvios-de-tráfico) que se verán afectadas (y qué alternativas tiene para circular).
 
-* **Corte de Tráfico**: Sábado, 30 de Mayo del 2026 **de 21:00 a 23:30**.
+* **Corte de Tráfico**: Sábado, 29 de Mayo del 2027 **de 21:00 a 23:30**.
 
 !!! question "Necesito ayuda"
 
