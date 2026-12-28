@@ -114,7 +114,7 @@ markdown_extensions:
 
 # Site navigation in the sidebar
 nav:
-  - 2026:
+  - 2027:
     - index.md
     - Reglamento:
       - reglamento/index.md
