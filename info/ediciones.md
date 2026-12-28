@@ -2,7 +2,7 @@
 
 ## 2027 - 11ª Edición
 
-[29 de Mayo del 2027](./2027/index.md){ .md-button }
+[29 de Mayo del 2027](./index.md){ .md-button }
 
 ## 2026 - 10ª Edición
 
